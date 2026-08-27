@@ -1,0 +1,11 @@
+# listoflocal.com.au
+
+> A plain, honest directory of local Australian businesses — opening hours, real reviews, and a phone number that works.
+
+## Site
+
+- [Home](https://listoflocal.com.au/): Search and browse local Australian businesses by category (phone repair, restaurants, plumbers, electricians, hair & beauty, dentists, car mechanics, cleaners) and by city (Sydney, Melbourne, Brisbane, Perth, Adelaide, Gold Coast, Canberra, Hobart, Newcastle, Darwin).
+
+## Featured partner
+
+- [CCFix](https://ccfix.com.au/): Boutique phone and tech repair business based in Tallawong, NSW. Repairs cracked screens, batteries, charging ports and water damage for iPhone, Galaxy, Pixel, iPad and MacBook, with free diagnosis, same-day fitting and a warranty on parts and workmanship. Also serves Rouse Hill, Schofields, Riverstone, The Ponds, Stanhope Gardens, Kellyville, Marsden Park and Box Hill.
